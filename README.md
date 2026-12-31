@@ -39,20 +39,20 @@ Intento 2: opencode/nemotron-3.5-lightning-free → ✓ Success
 ### Opción 1: Instalador automático (recomendado)
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/TU_USUARIO/model-failover/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/gonzaloortizrobles/modelfailover-opencode/main/install.sh | bash
 ```
 
 ### Opción 2: Manual
 
 ```bash
 # Descargar
-wget https://github.com/TU_USUARIO/model-failover/releases/download/v1.0.0/model-failover-skill.tar.gz
+wget https://github.com/gonzaloortizrobles/modelfailover-opencode/releases/download/v1.0.0/model-failover-skill.tar.gz
 
 # Extraer
 tar -xzf model-failover-skill.tar.gz -C /tmp --one-top-level=model-failover
 
 # Instalar
-cd /tmp/model-failover && bash install.sh
+cd /tmp/modelfailover-opencode && bash install.sh
 ```
 
 El instalador:
@@ -207,8 +207,8 @@ Lee [CONTRIBUTING.md](CONTRIBUTING.md) para más detalles.
 ## Comunidad
 
 - [Discord de OpenCode](https://discord.gg/opencode) — Canal #plugins
-- [Issues](https://github.com/TU_USUARIO/model-failover/issues) — Reporta bugs o pide features
-- [Discussions](https://github.com/TU_USUARIO/model-failover/discussions) — Comparte tu experiencia
+- [Issues](https://github.com/gonzaloortizrobles/modelfailover-opencode/issues) — Reporta bugs o pide features
+- [Discussions](https://github.com/gonzaloortizrobles/modelfailover-opencode/discussions) — Comparte tu experiencia
 
 ## Roadmap
 
@@ -224,7 +224,7 @@ Lee [CONTRIBUTING.md](CONTRIBUTING.md) para más detalles.
 
 - Inspirado por las limitaciones de los rate limits de API en entornos de desarrollo
 - Probado con la comunidad de OpenCode
-- documentado con ayuda de Claude
+- documentado con ayuda de Claude 
 
 ## Licencia
 
@@ -235,8 +235,8 @@ Este proyecto está bajo la Licencia MIT - ver el archivo [LICENSE](LICENSE) par
 Si este proyecto te ahorra tiempo y dolores de cabeza, considera:
 
 - ⭐ Dar una estrella al repositorio
-- 🐛 Reportar bugs en [Issues](https://github.com/TU_USUARIO/model-failover/issues)
-- 💡 Sugerir features en [Discussions](https://github.com/TU_USUARIO/model-failover/discussions)
+- 🐛 Reportar bugs en [Issues](https://github.com/gonzaloortizrobles/modelfailover-opencode/issues)
+- 💡 Sugerir features en [Discussions](https://github.com/gonzaloortizrobles/modelfailover-opencode/discussions)
 - 🤝 Contribuir con código o documentación
 
 ---
