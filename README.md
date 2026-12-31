@@ -240,5 +240,12 @@ Si este proyecto te ahorra tiempo y dolores de cabeza, considera:
 - 🤝 Contribuir con código o documentación
 
 ---
+## AVISO 
+
+**Es posible que muchos enlaces de la documentación no estén correctos, al instalar el plugin, instalenlo desde main para mayor seguridad y mejor experiencia en modelfailover-opencode**
+
+
 
 **Hecho con ☕ y muchos 429 por la comunidad de OpenCode**
+
+Gonzalo Ortiz Robles - RoblesProject y MarevaStudios
