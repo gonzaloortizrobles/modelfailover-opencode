@@ -1,0 +1,37 @@
+=== Escenario: Saldo Insuficiente (402) ===
+Fecha: 2026-12-30 14:30:12
+OpenCode: 2.7.0
+Modelo inicial: opencode/big-pickle
+
+--- Request del usuario ---
+"Genera un script de deployment para Kubernetes."
+
+--- Logs del plugin ---
+[14:30:12] Request iniciado con modelo: opencode/big-pickle
+[14:30:13] Error detectado: HTTP 402
+[14:30:13] Respuesta: {"error": {"type": "insufficient_balance", "message": "credit balance too low, please top up"}}
+[14:30:13] Acción: Provider-wide cooldown (onQuota=true, error de cuenta)
+[14:30:13] Cooldown añadido: proveedor "opencode" completo (1200000ms = 20 min)
+[14:30:13] Nota: Todos los modelos de opencode están ahora en cooldown
+[14:30:13] Buscando proveedor siguiente en chain...
+[14:30:13] Proveedor encontrado: nvidia
+[14:30:13] Modelo seleccionado: nvidia/qwen/qwen4-35b-a3b#none
+[14:30:13] Switch ejecutado: opencode/big-pickle → nvidia/qwen/qwen4-35b-a3b
+[14:30:14] Request reintentado con: nvidia/qwen/qwen4-35b-a3b
+[14:30:16] ✓ Success - Respuesta recibida
+
+--- Resultado ---
+Tiempo total: 3.8 segundos
+Reintentos usados: 2 de 10
+Saltos de proveedor: 1 (opencode → nvidia)
+Contexto preservado: Sí
+Intervención manual: No
+
+--- Estado final ---
+Cooldowns activos: 1
+  - proveedor "opencode" (todos los modelos): expira en 19m 55s
+Modelo activo: nvidia/qwen/qwen4-35b-a3b
+
+--- Nota ---
+Este escenario demuestra cómo el plugin maneja errores de cuenta/saldo
+pausando el proveedor completo y saltando a un proveedor alternativo.

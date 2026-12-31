@@ -1,0 +1,38 @@
+=== Escenario: Cuota Agotada (doble salto) ===
+Fecha: 2026-12-30 14:25:33
+OpenCode: 2.7.0
+Modelo inicial: opencode/big-pickle
+
+--- Request del usuario ---
+"Explica cómo funciona el autocommit de git."
+
+--- Logs del plugin ---
+[14:25:33] Request iniciado con modelo: opencode/big-pickle
+[14:25:34] Error detectado: HTTP 429
+[14:25:34] Respuesta: {"error": {"type": "insufficient_quota", "message": "you exceeded your current quota / free daily limit"}}
+[14:25:34] Acción: Saltar modelo (onQuota=true)
+[14:25:34] Cooldown añadido: opencode/big-pickle (900000ms = 15 min)
+[14:25:34] Modelo siguiente en chain: opencode/nemotron-3.5-lightning-free
+[14:25:34] Switch ejecutado: opencode/big-pickle → opencode/nemotron-3.5-lightning-free
+[14:25:35] Request reintentado con: opencode/nemotron-3.5-lightning-free
+[14:25:36] Error detectado: HTTP 429
+[14:25:36] Respuesta: {"error": {"type": "insufficient_quota", "message": "quota también agotada"}}
+[14:25:36] Acción: Saltar modelo (onQuota=true)
+[14:25:36] Cooldown añadido: opencode/nemotron-3.5-lightning-free (900000ms = 15 min)
+[14:25:36] Modelo siguiente en chain: opencode/deepseek-v4.1-flash-free
+[14:25:36] Switch ejecutado: opencode/nemotron-3.5-lightning-free → opencode/deepseek-v4.1-flash-free
+[14:25:37] Request reintentado con: opencode/deepseek-v4.1-flash-free
+[14:25:38] ✓ Success - Respuesta recibida
+
+--- Resultado ---
+Tiempo total: 4.2 segundos
+Reintentos usados: 3 de 10
+Saltos de modelo: 2
+Contexto preservado: Sí
+Intervención manual: No
+
+--- Estado final ---
+Cooldowns activos: 2
+  - opencode/big-pickle: expira en 14m 55s
+  - opencode/nemotron-3.5-lightning-free: expira en 14m 55s
+Modelo activo: opencode/deepseek-v4.1-flash-free

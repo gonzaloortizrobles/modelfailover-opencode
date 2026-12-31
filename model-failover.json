@@ -1,0 +1,28 @@
+{
+  "enabled": true,
+  "chain": [
+    { "providerID": "opencode", "id": "big-pickle" },
+    { "providerID": "opencode", "id": "nemotron-3.5-lightning-free" },
+    { "providerID": "opencode", "id": "deepseek-v4.1-flash-free" },
+    { "providerID": "opencode", "id": "muse-ember-1.1-free", "variant": "minimal" },
+    { "providerID": "opencode", "id": "hy4-flash-free", "variant": "none" },
+    { "providerID": "opencode", "id": "mimo-v2.6-flash-free" },
+    { "providerID": "opencode", "id": "flint-v1.1-free" },
+    { "providerID": "opencode", "id": "iceman-free" },
+    { "providerID": "nvidia", "id": "qwen/qwen4-35b-a3b", "variant": "none" },
+    { "providerID": "nvidia", "id": "nvidia/nemotron-3.5-lightning-30b-a3b", "variant": "none" },
+    { "providerID": "nvidia", "id": "thinkingmachines/inkling-2-mini", "variant": "low" }
+  ],
+  "onRateLimit": true,
+  "onQuota": true,
+  "onOverload": true,
+  "onTimeout": false,
+  "retryDelayMs": 1200,
+  "rateLimitCooldownMs": 120000,
+  "quotaCooldownMs": 900000,
+  "overloadCooldownMs": 60000,
+  "providerQuotaCooldownMs": 1200000,
+  "sessionFailedTtlMs": 600000,
+  "maxResumesPerWindow": 8,
+  "resumeWindowMs": 300000
+}

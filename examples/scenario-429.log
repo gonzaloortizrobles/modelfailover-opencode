@@ -1,0 +1,29 @@
+=== Escenario: Rate Limit (429) ===
+Fecha: 2026-12-30 14:23:15
+OpenCode: 2.7.0
+Modelo inicial: opencode/big-pickle
+
+--- Request del usuario ---
+"Prepara un resumen de 5 puntos de este proyecto."
+
+--- Logs del plugin ---
+[14:23:15] Request iniciado con modelo: opencode/big-pickle
+[14:23:16] Error detectado: HTTP 429
+[14:23:16] Respuesta: {"error": {"type": "rate_limit_exceeded", "message": "too many requests for model big-pickle"}}
+[14:23:16] Acción: Saltar modelo (onRateLimit=true)
+[14:23:16] Cooldown añadido: opencode/big-pickle (120000ms = 2 min)
+[14:23:16] Modelo siguiente en chain: opencode/nemotron-3.5-lightning-free
+[14:23:16] Switch ejecutado: opencode/big-pickle → opencode/nemotron-3.5-lightning-free
+[14:23:17] Request reintentado con: opencode/nemotron-3.5-lightning-free
+[14:23:18] ✓ Success - Respuesta recibida
+
+--- Resultado ---
+Tiempo total: 1.4 segundos
+Reintentos usados: 2 de 10
+Contexto preservado: Sí
+Intervención manual: No
+
+--- Estado final ---
+Cooldowns activos: 1
+  - opencode/big-pickle: expira en 1m 58s
+Modelo activo: opencode/nemotron-3.5-lightning-free

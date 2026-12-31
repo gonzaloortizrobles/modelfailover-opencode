@@ -1,0 +1,29 @@
+=== Escenario: Sobrecarga (503) ===
+Fecha: 2026-12-30 14:27:45
+OpenCode: 2.7.0
+Modelo inicial: opencode/big-pickle
+
+--- Request del usuario ---
+"¿Cuál es la diferencia entre REST y GraphQL?"
+
+--- Logs del plugin ---
+[14:27:45] Request iniciado con modelo: opencode/big-pickle
+[14:27:46] Error detectado: HTTP 503
+[14:27:46] Respuesta: {"error": {"type": "overloaded", "message": "the server is currently overloaded with other requests"}}
+[14:27:46] Acción: Saltar modelo (onOverload=true)
+[14:27:46] Cooldown añadido: opencode/big-pickle (60000ms = 1 min)
+[14:27:46] Modelo siguiente en chain: opencode/nemotron-3.5-lightning-free
+[14:27:46] Switch ejecutado: opencode/big-pickle → opencode/nemotron-3.5-lightning-free
+[14:27:47] Request reintentado con: opencode/nemotron-3.5-lightning-free
+[14:27:48] ✓ Success - Respuesta recibida
+
+--- Resultado ---
+Tiempo total: 2.3 segundos
+Reintentos usados: 2 de 10
+Contexto preservado: Sí
+Intervención manual: No
+
+--- Estado final ---
+Cooldowns activos: 1
+  - opencode/big-pickle: expira en 58s
+Modelo activo: opencode/nemotron-3.5-lightning-free
