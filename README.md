@@ -6,7 +6,7 @@
 
 | Estado | OpenCode | Licencia | Stars |
 |--------|----------|----------|-------|
-| ![Version](https://img.shields.io/badge/version-2.7.0-blue) | ![OpenCode](https://img.shields.io/badge/opencode-2.7.0-brightgreen) | ![License](https://img.shields.io/badge/license-MIT-lightgrey) | ![Stars](https://img.shields.io/github/stars/TU_USUARIO/model-failover) |
+| ![Version](https://img.shields.io/badge/version-2.7.0-blue) | ![OpenCode](https://img.shields.io/badge/opencode-2.7.0-brightgreen) | ![License](https://img.shields.io/badge/license-MIT-lightgrey) | ![Stars](https://img.shields.io/github/stars/gonzaloortizrobles/modelfailover-opencode) |
 
 ## El problema
 
